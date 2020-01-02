@@ -1,9 +1,10 @@
 - [The Basics](#the-basics)
   - [Defining a Single Palette](#defining-a-single-palette)
   - [Troubleshooting](#troubleshooting)
+  - [Usage](#usage)
 - [Naming and Using a Specific Palette](#naming-and-using-a-specific-palette)
   - [Configuration](#configuration)
-  - [Usage](#usage)
+  - [Usage](#usage-1)
 - [Configuring the Palette Based on the Site](#configuring-the-palette-based-on-the-site)
   - [Configuration](#configuration-1)
   - [Considerations](#considerations)
@@ -47,7 +48,8 @@ A few things warrant further explanation here:
 1. `maxColumns` is optional (defaults to 4) and represents the maximum width of the color picker in terms of columns.
 1. `showClearButton` is optional (defaults to true) and indicates that the editor should be able to clear the selected color via a button.
 3. The color name is optional and is used as a tooltip in the UI (otherwise the value is shown).
-Usage
+
+### Usage
 
 Utilizing this color palette is then as simple decorating it with the ColorPickerAttribute (`DoubleJay.Epi.ConfigurableColorPicker.Infrastructure`):
 
