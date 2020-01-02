@@ -212,4 +212,4 @@ To do this as of Configurable Color Picker v2 it’s necessary to assign IDs to 
 This defines a default palette (with the ID 1) and then 2 alternative named palettes. Both these palettes fallback to using the default palette but with alterations, the ‘Magenta Alternative’ switches out the color with ID 3 to magenta, whilst the ‘Non-Clearable Alternative’ removes the button which clears the color selection.
 
 ### Considerations
-
+When fallbacks are used name and host configurations are not applied automatically, which means that these should be defined for each palette individually (if required) regardless of fallbacks.
