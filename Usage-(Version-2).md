@@ -1,3 +1,16 @@
+- [The Basics](#the-basics)
+  - [Defining a Single Palette](#defining-a-single-palette)
+  - [Troubleshooting](#troubleshooting)
+- [Naming and Using a Specific Palette](#naming-and-using-a-specific-palette)
+  - [Configuration](#configuration)
+  - [Usage](#usage)
+- [Configuring the Palette Based on the Site](#configuring-the-palette-based-on-the-site)
+  - [Configuration](#configuration-1)
+  - [Considerations](#considerations)
+- [Assigning a Fallback Palette](#assigning-a-fallback-palette)
+  - [Configuration](#configuration-2)
+  - [Considerations](#considerations-1)
+
 ## The Basics
 ### Defining a Single Palette
 
