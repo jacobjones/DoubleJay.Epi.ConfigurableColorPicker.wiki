@@ -58,7 +58,7 @@ Utilizing this color palette is then as simple decorating it with the ColorPicke
 public virtual IColor Color { get; set; }
 ```
 
-As per the snippet above this gives an IColor (DoubleJay.Epi.ConfigurableColorPicker.Models) which contains the ID, Name and Value.
+As per the snippet above this gives an IColor (`DoubleJay.Epi.ConfigurableColorPicker.Models`) which contains the ID, Name and Value.
 
 ### Troubleshooting
 
