@@ -1,4 +1,5 @@
-Home
-Getting Started
-Version 1
-Version 2
+* Home
+
+### Getting Started
+* Version 1
+* Version 2
