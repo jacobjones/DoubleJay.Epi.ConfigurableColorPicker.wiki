@@ -46,6 +46,8 @@ A few things warrant further explanation here:
 1. `showClearButton` is optional (defaults to true) and indicates that the editor should be able to clear the selected color via a button.
 3. The color name is optional and is used as a tooltip in the UI (otherwise the value is shown).
 
+A palette with no host or fallback defined (as shown in the example above) is considered the default and is used as the final fallback for all other palettes. See the [Assigning a Fallback Palette](#assigning-a-fallback-palette) section for more information.
+
 ### Usage
 
 Utilizing this color palette is then as simple decorating it with the ColorPicker `UIHint` (`DoubleJay.Epi.ConfigurableColorPicker`) and specifying the PropertyPaletteColor (also `DoubleJay.Epi.ConfigurableColorPicker`) as the backing type.
