@@ -74,38 +74,38 @@ This is easily achieved in the configuration:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <colorPalettes>
-   <colorPalette>
-     <name>Standard</name>
-     <colors>
-       <color id="1">
-         <value>#ff00ff</value>
-         <name>Magenta</name>
-       </color>
-       <color id="2">
-         <value>#ffff00</value>
-         <name>Yellow</name>
-       </color>
-     </colors>
-   </colorPalette>
-   <colorPalette>
-     <name>Editorial</name>
-     <maxColumns>2</maxColumns>
-     <showClearButton>false</showClearButton>
-     <colors>
-       <color id="1">
-         <value>#00ff00</value>
-         <name>Lime Green</name>
-       </color>
-       <color id="2">
-         <value>#00ffff</value>
-         <name>Cyan</name>
-       </color>
-       <color id="3">
-         <value>#000</value>
-         <name>Black</name>
-       </color>
-     </colors>
-   </colorPalette>
+  <colorPalette>
+    <name>Standard</name>
+    <colors>
+      <color id="1">
+        <value>#ff00ff</value>
+        <name>Magenta</name>
+      </color>
+      <color id="2">
+        <value>#ffff00</value>
+        <name>Yellow</name>
+      </color>
+    </colors>
+  </colorPalette>
+  <colorPalette>
+    <name>Editorial</name>
+    <maxColumns>2</maxColumns>
+    <showClearButton>false</showClearButton>
+    <colors>
+      <color id="1">
+        <value>#00ff00</value>
+        <name>Lime Green</name>
+      </color>
+      <color id="2">
+        <value>#00ffff</value>
+        <name>Cyan</name>
+      </color>
+      <color id="3">
+        <value>#000</value>
+        <name>Black</name>
+      </color>
+    </colors>
+  </colorPalette>
 </colorPalettes>
 ```
 
@@ -168,8 +168,8 @@ This is achievable in configuration by specifying the hosts:
         <name>Cyan</name>
       </color>
       <color id="3">
-         <value>#ffff00</value>
-         <name>Yellow</name>
+        <value>#ffff00</value>
+        <name>Yellow</name>
       </color>
     </colors>
   </colorPalette>
