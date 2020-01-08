@@ -187,7 +187,7 @@ When utilizing this functionality ideally the palettes would have the same numbe
 
 Fallbacks are useful when you want to want to re-use a palette with only a few changes (e.g. a few color substitutions or removing the button allowing editors to clear their color selection).
 
-To do this as of Configurable Color Picker v2 it’s necessary to assign IDs to the color palettes so a specific palette can be referenced. An example of this configuration is shown here:
+Fallbacks were overhauled in version 2 of the Configurable Color Picker to remove the requirement of automatic fallbacks to the default palette. This means that as of version 2 it’s necessary to assign IDs to the color palettes so a specific palette can be referenced. An example of this configuration is shown here:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
