@@ -122,46 +122,51 @@ When utilizing this functionality ideally the palettes would have the same numbe
 ## Assigning a Fallback Palette
 ### Configuration
 
-Fallbacks are useful when you want to want to re-use a palette with only a few changes (e.g. a few color substitutions or removing the button allowing editors to clear their color selection).
+Fallbacks are useful when you want to want to re-use a palette between sites unchanged or make limited modifications (e.g. a few color substitutions or removing the button allowing editors to clear their color selection).
 
-TODO: Update the below for version 1
+The following example shows how fallbacks work:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <colorPalettes>
- <colorPalette>
-   <colors>
-     <color id="1">
-       <value>#fff</value>
-       <name>White</name>
-     </color>
-     <color id="2">
-       <value>#ff0000</value>
-       <name>Red</name>
-     </color>
-     <color id="3">
-       <value>#0000ff</value>
-       <name>Blue</name>
-     </color>
-   </colors>
-   </colorPalette>
-   <colorPalette id="2" fallback="1">
-     <name>Magenta Alternative</name>
-     <colors>
-       <color id="3">
-         <value>#ff00ff</value>
-         <name>Magenta</name>
-       </color>
-     </colors>
-   </colorPalette>
-   <colorPalette id="3" fallback="1">
-     <name>Non-Clearable Alternative</name>
-     <showClearButton>false</showClearButton>
-   </colorPalette>
+  <colorPalette>
+    <colors>
+      <color id="1">
+        <value>#fff</value>
+        <name>White</name>
+      </color>
+      <color id="2">
+        <value>#ff0000</value>
+        <name>Red</name>
+      </color>
+      <color id="3">
+        <value>#0000ff</value>
+        <name>Blue</name>
+      </color>
+    </colors>
+  </colorPalette>
+  <colorPalette host="alloy-micro-prod.com">
+    <colors>
+      <color id="3">
+        <value>#ff00ff</value>
+        <name>Magenta</name>
+      </color>
+    </colors>
+  </colorPalette>
+  <colorPalette host="alloy-prod.com" fallback="alloy-micro-prod.com">
+    <showClearButton>false</showClearButton>
+    <colors>
+      <color id="1">
+        <value>#ffff00</value>
+        <name>Yellow</name>
+      </color>
+    </colors>
+  </colorPalette>
 </colorPalettes>
 ```
 
-This defines a default palette (with the ID 1) and then 2 alternative named palettes. Both these palettes fallback to using the default palette but with alterations, the ‘Magenta Alternative’ switches out the color with ID 3 to magenta, whilst the ‘Non-Clearable Alternative’ removes the button which clears the color selection.
+This defines a default palette and then 2 additional palettes for specific host names. Each palette ultimately fallbacks to the default palette which means our fallback order for this example looks like this:
 
-### Considerations
-When fallbacks are used name and host configurations are not applied automatically, which means that these should be defined for each palette individually (if required) regardless of fallbacks.
+alloy-prod.com palette ⭢ alloy-micro-prod.com palette ⭢ default palette 
+
+This means that the palette for `alloy-micro-prod.com` shares the white and red colors with the default palette only replacing the blue (ID 3). Similarly, the palette for `alloy-prod.com` has the red from the default palette (with ID 2) and magenta (ID 3) from the `alloy-prod.com` palette. It additionally removes the button which clears the color selection..
