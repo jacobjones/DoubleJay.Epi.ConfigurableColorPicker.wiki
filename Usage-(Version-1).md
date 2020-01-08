@@ -60,6 +60,16 @@ public virtual IColor Color { get; set; }
 
 As per the snippet above this gives an IColor (`DoubleJay.Epi.ConfigurableColorPicker.Models`) which contains the ID, Name and Value.
 
+Setting a default value is also straight-forward:
+
+```cs
+public override void SetDefaultValues(ContentType contentType)
+{
+    base.SetDefaultValues(contentType);
+    Color = new Color(3);
+}
+```
+
 ### Troubleshooting
 
 Should a palette not appear in the UI or be missing a color please refer to the log files, the Configurable Color Picker includes extensive logging especially with regards to invalid configuration structure and issues like duplicate color IDs.
