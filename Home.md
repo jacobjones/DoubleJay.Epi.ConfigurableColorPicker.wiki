@@ -2,3 +2,4 @@ The Configurable Color Picker provides a easy-to-use color picker for Episerverâ
 
 ![Configurable Color Picker](https://raw.githubusercontent.com/jacobjones/DoubleJay.Epi.ConfigurableColorPicker/master/images/configurable-color-picker.png)
 
+**Version 2** added the ability to name palettes and use these throughout the website, as such, configuration and usage changed significantly.
