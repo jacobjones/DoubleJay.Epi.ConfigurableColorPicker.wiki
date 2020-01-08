@@ -4,5 +4,5 @@ The Configurable Color Picker provides an easy-to-use color picker for Episerver
 
 **Version 2** added the ability to name palettes and use these throughout the website, as such, configuration and usage changed significantly. Please consult with the relevant documentation:
 
-- **[[Usage (Version 2)|Usage-(Version-2)]]**
+- [[Usage (Version 2)|Usage-(Version-2)]]
 - [[Usage (Version 1)|Usage-(Version-1)]]
