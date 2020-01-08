@@ -167,6 +167,9 @@ The following example shows how fallbacks work:
 
 This defines a default palette and then 2 additional palettes for specific host names. Each palette ultimately fallbacks to the default palette which means our fallback order for this example looks like this:
 
-alloy-prod.com palette ⭢ alloy-micro-prod.com palette ⭢ default palette 
+alloy-prod.com palette → alloy-micro-prod.com palette → default palette 
 
-This means that the palette for `alloy-micro-prod.com` shares the white and red colors with the default palette only replacing the blue (ID 3). Similarly, the palette for `alloy-prod.com` has the red from the default palette (with ID 2) and magenta (ID 3) from the `alloy-prod.com` palette. It additionally removes the button which clears the color selection..
+This means that the palette for `alloy-micro-prod.com` shares the white and red colors with the default palette only replacing the blue (ID 3). Similarly, the palette for `alloy-prod.com` has the red (ID 2)  from the default palette and magenta (ID 3) from the `alloy-prod.com` palette. It additionally removes the button which clears the color selection.
+
+### Considerations
+As noted, all palettes ultimately fallback to the default which therefore dictates the minimum number of colors required.
