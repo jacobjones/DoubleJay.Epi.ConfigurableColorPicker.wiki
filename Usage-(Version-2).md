@@ -192,35 +192,35 @@ To do this as of Configurable Color Picker v2 it’s necessary to assign IDs to 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <colorPalettes>
- <colorPalette id="1">
-   <colors>
-     <color id="1">
-       <value>#fff</value>
-       <name>White</name>
-     </color>
-     <color id="2">
-       <value>#ff0000</value>
-       <name>Red</name>
-     </color>
-     <color id="3">
-       <value>#0000ff</value>
-       <name>Blue</name>
-     </color>
-   </colors>
-   </colorPalette>
-   <colorPalette id="2" fallback="1">
-     <name>Magenta Alternative</name>
-     <colors>
-       <color id="3">
-         <value>#ff00ff</value>
-         <name>Magenta</name>
-       </color>
-     </colors>
-   </colorPalette>
-   <colorPalette id="3" fallback="1">
-     <name>Non-Clearable Alternative</name>
-     <showClearButton>false</showClearButton>
-   </colorPalette>
+  <colorPalette id="1">
+    <colors>
+      <color id="1">
+        <value>#fff</value>
+        <name>White</name>
+      </color>
+      <color id="2">
+        <value>#ff0000</value>
+        <name>Red</name>
+      </color>
+      <color id="3">
+        <value>#0000ff</value>
+        <name>Blue</name>
+      </color>
+    </colors>
+  </colorPalette>
+  <colorPalette id="2" fallback="1">
+    <name>Magenta Alternative</name>
+    <colors>
+      <color id="3">
+        <value>#ff00ff</value>
+        <name>Magenta</name>
+      </color>
+    </colors>
+  </colorPalette>
+  <colorPalette id="3" fallback="1">
+    <name>Non-Clearable Alternative</name>
+    <showClearButton>false</showClearButton>
+  </colorPalette>
 </colorPalettes>
 ```
 
